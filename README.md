@@ -1,5 +1,8 @@
 # opencode-docview
 
+> [!WARNING]
+> This package is no longer maintained.
+
 Markdown doc viewer side panel for the OpenCode TUI, with line numbers and GitHub-style range copying.
 
 Requires OpenCode 2.1 or later.
